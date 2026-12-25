@@ -1,0 +1,485 @@
+table,column,patients_with_value,decision,category,reason
+clinical,project.project_id,1098,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,cases.case_id,1098,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+clinical,cases.consent_type,1088,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,cases.days_to_consent,1054,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,cases.days_to_lost_to_followup,0,IGNORED,EMPTY,No value for any patient
+clinical,cases.disease_type,1098,IGNORED,REDUNDANT,Same information as a kept column
+clinical,cases.index_date,1096,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,cases.lost_to_followup,716,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,cases.primary_site,1098,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,cases.submitter_id,1098,KEPT,Patient ID,"Patient ID: joins the tables and modalities, never a model input"
+clinical,demographic.age_at_index,1097,KEPT,INPUT,INPUT: age
+clinical,demographic.age_is_obfuscated,1096,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,demographic.cause_of_death,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.cause_of_death_source,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.country_of_birth,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.country_of_residence_at_enrollment,697,IGNORED,ADMINISTRATIVE,"Describes the hospital, era or paperwork rather than the tumour"
+clinical,demographic.days_to_birth,1082,IGNORED,REDUNDANT,Same information as a kept column
+clinical,demographic.days_to_death,151,KEPT,LABEL,LABEL: survival time for patients who died
+clinical,demographic.demographic_id,1097,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+clinical,demographic.education_level,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.ethnicity,1097,IGNORED,SOCIAL,"Social category: confounded with hospital and access to care, and a fairness risk"
+clinical,demographic.marital_status,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.occupation_duration_years,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.population_group,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.race,1097,IGNORED,SOCIAL,"Social category: confounded with hospital and access to care, and a fairness risk"
+clinical,demographic.sex_at_birth,1097,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,demographic.submitter_id,1097,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+clinical,demographic.vital_status,1097,KEPT,LABEL,LABEL: died or alive
+clinical,demographic.year_of_birth,1,IGNORED,REDUNDANT,Same information as a kept column
+clinical,demographic.year_of_birth_range,0,IGNORED,EMPTY,No value for any patient
+clinical,demographic.year_of_death,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.adrenal_hormone,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.age_at_diagnosis,1082,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.ajcc_clinical_m,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ajcc_clinical_n,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ajcc_clinical_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ajcc_clinical_t,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ajcc_pathologic_m,1097,KEPT,INPUT,"INPUT: distant metastasis, MX treated as unknown"
+clinical,diagnoses.ajcc_pathologic_n,1097,KEPT,INPUT,"INPUT: lymph-node stage, grouped N0-N3"
+clinical,diagnoses.ajcc_pathologic_stage,1086,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.ajcc_pathologic_t,1097,KEPT,INPUT,"INPUT: tumour size/extent, grouped T1-T4"
+clinical,diagnoses.ajcc_serum_tumor_markers,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ajcc_staging_system_edition,956,IGNORED,ADMINISTRATIVE,"Describes the hospital, era or paperwork rather than the tumour"
+clinical,diagnoses.ann_arbor_b_symptoms,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ann_arbor_b_symptoms_described,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ann_arbor_b_symptoms_described_array,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ann_arbor_clinical_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ann_arbor_extranodal_involvement,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ann_arbor_pathologic_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.best_overall_response,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.burkitt_lymphoma_clinical_variant,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.calgb_risk_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.cancer_detection_method,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.child_pugh_classification,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.clark_level,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.classification_of_tumor,1097,KEPT,FILTER,FILTER: selects the primary tumour row
+clinical,diagnoses.cog_liver_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.cog_neuroblastoma_risk_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.cog_renal_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.cog_rhabdomyosarcoma_risk_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.contiguous_organ_invaded,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.days_to_best_overall_response,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.days_to_diagnosis,1097,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,diagnoses.days_to_last_follow_up,1,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,diagnoses.days_to_last_known_disease_status,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.days_to_recurrence,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.diagnosis_id,1097,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+clinical,diagnoses.diagnosis_is_primary_disease,1096,KEPT,FILTER,FILTER: selects the primary tumour row
+clinical,diagnoses.double_expressor_lymphoma,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.double_hit_lymphoma,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.eln_risk_classification,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.enneking_msts_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.enneking_msts_metastasis,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.enneking_msts_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.enneking_msts_tumor_site,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ensat_clinical_m,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ensat_pathologic_n,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ensat_pathologic_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ensat_pathologic_t,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.esophageal_columnar_dysplasia_degree,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.esophageal_columnar_metaplasia_present,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.fab_morphology_code,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.figo_stage,1,IGNORED,NEARLY EMPTY,Only 1 patient(s) have a value
+clinical,diagnoses.figo_staging_edition_year,1,IGNORED,NEARLY EMPTY,Only 1 patient(s) have a value
+clinical,diagnoses.first_symptom_longest_duration,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.first_symptom_prior_to_diagnosis,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.gastric_esophageal_junction_involvement,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.gleason_grade_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.gleason_grade_tertiary,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.gleason_patterns_percent,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.gleason_score,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.goblet_cells_columnar_mucosa_present,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.icd_10_code,1097,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.igcccg_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.inpc_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.inpc_histologic_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.inrg_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.inss_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.international_prognostic_index,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.irs_group,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.irs_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ishak_fibrosis_score,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.iss_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.last_known_disease_status,1,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,diagnoses.laterality,1096,IGNORED,NOT PROGNOSTIC,Little established link with survival
+clinical,diagnoses.margin_distance,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.margins_involved_site,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.masaoka_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.max_tumor_bulk_site,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.medulloblastoma_molecular_classification,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.melanoma_known_primary,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.metastasis_at_diagnosis,410,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.method_of_diagnosis,998,IGNORED,ADMINISTRATIVE,"Describes the hospital, era or paperwork rather than the tumour"
+clinical,diagnoses.mitosis_karyorrhexis_index,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.morphology,1097,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.ovarian_specimen_status,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ovarian_surface_involvement,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.pediatric_kidney_staging,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.peritoneal_fluid_cytological_status,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.primary_diagnosis,1097,KEPT,INPUT,"INPUT: histology, grouped ductal / lobular / other"
+clinical,diagnoses.primary_gleason_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.prior_malignancy,1097,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,diagnoses.prior_treatment,1097,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,diagnoses.progression_or_recurrence,1,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,diagnoses.residual_disease,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.satellite_nodule_present,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.secondary_gleason_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.site_of_resection_or_biopsy,1097,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.sites_of_involvement,1096,IGNORED,NOT PROGNOSTIC,Little established link with survival
+clinical,diagnoses.sites_of_involvement_count,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.submitter_id,1097,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+clinical,diagnoses.supratentorial_localization,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.synchronous_malignancy,1097,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+clinical,diagnoses.tissue_or_organ_of_origin,1097,IGNORED,REDUNDANT,Same information as a kept column
+clinical,diagnoses.tumor_burden,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.tumor_confined_to_organ_of_origin,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.tumor_depth,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.tumor_focality,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.tumor_grade,1,IGNORED,NEARLY EMPTY,Only 1 patient(s) have a value
+clinical,diagnoses.tumor_grade_category,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.tumor_of_origin,85,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+clinical,diagnoses.tumor_regression_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_clinical_m,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_clinical_n,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_clinical_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_clinical_t,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_pathologic_m,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_pathologic_n,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_pathologic_stage,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_pathologic_t,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.uicc_staging_system_edition,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.ulceration_indicator,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.weiss_assessment_findings,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.weiss_assessment_score,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.who_cns_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.who_nte_grade,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.wilms_tumor_histologic_subtype,0,IGNORED,EMPTY,No value for any patient
+clinical,diagnoses.year_of_diagnosis,1095,IGNORED,ADMINISTRATIVE,"Describes the hospital, era or paperwork rather than the tumour"
+clinical,treatments.chemo_concurrent_to_radiation,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.clinical_trial_indicator,375,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.course_number,254,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.days_to_treatment_end,713,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.days_to_treatment_start,805,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.drug_category,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.embolic_agent,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.initial_disease_status,1094,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.lesions_treated_number,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.margin_distance,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.margin_status,1094,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.margins_involved_site,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.number_of_cycles,312,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.number_of_fractions,387,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.prescribed_dose,371,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.prescribed_dose_units,371,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.pretreatment,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.protocol_identifier,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.radiosensitizing_agent,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.reason_treatment_ended,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.reason_treatment_not_given,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.regimen_or_line_of_therapy,5,IGNORED,NEARLY EMPTY,Only 5 patient(s) have a value
+clinical,treatments.residual_disease,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.route_of_administration,421,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.submitter_id,1097,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.therapeutic_agents,776,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.therapeutic_levels_achieved,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.therapeutic_target_level,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.timepoint_category,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_anatomic_sites,1095,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_dose,545,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_dose_max,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_dose_units,545,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_duration,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_effect,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_effect_indicator,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_frequency,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_id,1097,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_intent_type,1096,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_or_therapy,1097,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_outcome,707,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_outcome_duration,0,IGNORED,EMPTY,No value for any patient
+clinical,treatments.treatment_type,1097,IGNORED,LEAKAGE,"Treatment is given after diagnosis and chosen by risk, so it would bias a prediction made at diagnosis"
+clinical,treatments.treatment_type_administered,0,IGNORED,EMPTY,No value for any patient
+exposure,project.project_id,1,IGNORED,NEARLY EMPTY,"The table covers 1 of 1,098 patients"
+exposure,cases.case_id,1,IGNORED,NEARLY EMPTY,"The table covers 1 of 1,098 patients"
+exposure,cases.submitter_id,1,IGNORED,NEARLY EMPTY,"The table covers 1 of 1,098 patients"
+exposure,exposures.age_at_last_exposure,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.age_at_onset,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.alcohol_days_per_week,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.alcohol_drinks_per_day,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.alcohol_frequency,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.alcohol_history,1,IGNORED,NEARLY EMPTY,"The table covers 1 of 1,098 patients"
+exposure,exposures.alcohol_intensity,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.alcohol_type,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.asbestos_exposure_type,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.chemical_exposure_type,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.cigarettes_per_day,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.environmental_tobacco_smoke_exposure,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_duration,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_duration_hrs_per_day,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_duration_years,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_id,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_source,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.exposure_type,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.occupation_duration_years,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.occupation_type,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.pack_years_smoked,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.parent_with_radiation_exposure,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.secondhand_smoke_as_child,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.smoking_frequency,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.submitter_id,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.time_between_waking_and_first_smoke,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.tobacco_smoking_onset_year,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.tobacco_smoking_quit_year,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.tobacco_smoking_status,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.type_of_smoke_exposure,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.type_of_tobacco_used,0,IGNORED,EMPTY,No value for any patient
+exposure,exposures.use_per_day,0,IGNORED,EMPTY,No value for any patient
+family_history,project.project_id,0,IGNORED,EMPTY,No value for any patient
+family_history,cases.case_id,0,IGNORED,EMPTY,No value for any patient
+family_history,cases.submitter_id,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.family_history_id,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relationship_age_at_diagnosis,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relationship_primary_diagnosis,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relationship_sex_at_birth,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relationship_type,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relative_deceased,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relative_smoker,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relative_with_cancer_history,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.relatives_with_cancer_history_count,0,IGNORED,EMPTY,No value for any patient
+family_history,family_histories.submitter_id,0,IGNORED,EMPTY,No value for any patient
+follow_up,project.project_id,1096,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+follow_up,cases.case_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,cases.submitter_id,1096,KEPT,Patient ID,"Patient ID: joins the tables and modalities, never a model input"
+follow_up,follow_ups.adverse_event,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.adverse_event_grade,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.barretts_esophagus_goblet_cells_present,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.cause_of_response,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.days_to_adverse_event,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.days_to_first_event,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.days_to_follow_up,1096,KEPT,LABEL,LABEL: survival time (last contact) for survivors
+follow_up,follow_ups.days_to_imaging,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.days_to_progression,66,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.days_to_progression_free,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.days_to_recurrence,25,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.discontiguous_lesion_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.disease_response,1070,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.ecog_performance_status,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.evidence_of_progression_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.evidence_of_recurrence_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.first_event,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.follow_up_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,follow_ups.histologic_progression,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.history_of_tumor,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.history_of_tumor_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.hormone_replacement_therapy_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_anatomic_site,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_findings,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_result,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_suv,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_suv_max,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.imaging_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.karnofsky_performance_status,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.peritoneal_washing_results,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.procedures_performed,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.progression_or_recurrence,96,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.progression_or_recurrence_anatomic_site,96,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.progression_or_recurrence_type,96,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.recist_targeted_regions_number,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.recist_targeted_regions_sum,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.scan_tracer_used,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.submitter_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,follow_ups.timepoint_category,1096,IGNORED,LEAKAGE,Recorded after diagnosis or reveals the outcome
+follow_up,follow_ups.treatment_emergent_adverse_event,0,IGNORED,EMPTY,No value for any patient
+follow_up,follow_ups.year_of_follow_up,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.aa_change,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.aneuploidy,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.antigen,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.biospecimen_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.biospecimen_volume,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.blood_test_normal_range_lower,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.blood_test_normal_range_upper,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.cell_count,106,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.chromosomal_translocation,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.chromosome,237,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+follow_up,molecular_tests.chromosome_arm,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.clonality,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.copy_number,106,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.cytoband,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.days_to_test,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.exon,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.gene_symbol,1049,KEPT,INPUT,"INPUT: identifies ER, PR and HER2 tests"
+follow_up,molecular_tests.histone_family,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.histone_variant,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.hpv_strain,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.intron,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.laboratory_test,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.loci_abnormal_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.loci_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.locus,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.mismatch_repair_mutation,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.mitotic_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.mitotic_total_area,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.molecular_analysis_method,1049,KEPT,INPUT,INPUT: lets FISH override IHC for HER2
+follow_up,molecular_tests.molecular_consequence,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.molecular_test_id,1049,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,molecular_tests.mutation_codon,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.pathogenicity,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.ploidy,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.second_exon,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.second_gene_symbol,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.specialized_molecular_test,235,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+follow_up,molecular_tests.staining_intensity_scale,160,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.staining_intensity_value,673,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.submitter_id,1049,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,molecular_tests.test_analyte_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.test_result,1049,KEPT,INPUT,"INPUT: ER, PR and HER2 status"
+follow_up,molecular_tests.test_units,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.test_value,235,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.test_value_range,538,IGNORED,TEST DETAIL,Raw detail behind the ER/PR/HER2 result already kept; missing for many patients
+follow_up,molecular_tests.timepoint_category,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.transcript,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.variant_origin,0,IGNORED,EMPTY,No value for any patient
+follow_up,molecular_tests.variant_type,424,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+follow_up,molecular_tests.zygosity,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.aids_risk_factors,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.bmi,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.body_surface_area,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.cd4_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.cdc_hiv_risk_factors,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.comorbidities,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.comorbidity_method_of_diagnosis,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.days_to_comorbidity,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.days_to_risk_factor,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.diabetes_treatment_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.dlco_ref_predictive_percent,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.exercise_frequency_weekly,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.eye_color,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.fertility_history,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.fev1_fvc_post_bronch_percent,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.fev1_fvc_pre_bronch_percent,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.fev1_ref_post_bronch_percent,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.fev1_ref_pre_bronch_percent,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.haart_treatment_indicator,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.height,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hepatitis_sustained_virological_response,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hiv_viral_load,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hormonal_contraceptive_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hormonal_contraceptive_use,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hormonal_replacement_therapy_status,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hormone_replacement_therapy_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hysterectomy_margins_involved,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.hysterectomy_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.immunosuppressive_treatment_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.menopause_status,1023,IGNORED,SHORTCUT,"Missing values mark two hospitals with high death counts, so models learn the hospital; age covers the biology"
+follow_up,other_clinical_attributes.myasthenia_gravis_classification,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.nadir_cd4_count,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.nononcologic_therapeutic_agents,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.number_of_pregnancies,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.other_clinical_attribute_id,1023,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,other_clinical_attributes.oxygen_use_indicator,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.oxygen_use_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.pancreatitis_onset_year,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.pregnancy_outcome,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.pregnant_at_diagnosis,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.premature_at_birth,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.reflux_treatment_type,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.risk_factor_method_of_diagnosis,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.risk_factor_treatment,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.risk_factors,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.submitter_id,1023,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+follow_up,other_clinical_attributes.timepoint_category,1023,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+follow_up,other_clinical_attributes.treatment_frequency,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_corrected,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_corrected_age_range,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_corrected_laterality,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_corrected_method,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_history,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.undescended_testis_history_laterality,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.viral_hepatitis_serology_tests,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.weeks_gestation_at_birth,0,IGNORED,EMPTY,No value for any patient
+follow_up,other_clinical_attributes.weight,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,project.project_id,1096,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+pathology_detail,cases.case_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+pathology_detail,cases.submitter_id,1096,KEPT,Patient ID,"Patient ID: joins the tables and modalities, never a model input"
+pathology_detail,diagnoses.diagnosis_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+pathology_detail,diagnoses.submitter_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+pathology_detail,pathology_details.additional_pathology_findings,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.anaplasia_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.anaplasia_present_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.bone_marrow_malignant_cells,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.breslow_thickness,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.breslow_thickness_category,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.circumferential_resection_margin,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.columnar_mucosa_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.consistent_pathology_review,1096,IGNORED,CONSTANT,"Same or nearly the same value for everyone, so nothing to learn"
+pathology_detail,pathology_details.days_to_pathology_detail,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.dysplasia_degree,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.dysplasia_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.epithelioid_cell_percent_range,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extracapsular_extension,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extracapsular_extension_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extranodal_extension,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extraocular_nodule_size,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extrascleral_extension_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.extrathyroid_extension,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.greatest_tumor_dimension,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.gross_tumor_weight,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.histologic_progression_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.intratubular_germ_cell_neoplasia_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.largest_extrapelvic_peritoneal_focus,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_node_dissection_method,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_node_dissection_site,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_node_involved_site,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_node_involvement,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_nodes_positive,934,KEPT,INPUT,INPUT: number of positive nodes
+pathology_detail,pathology_details.lymph_nodes_removed,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.lymph_nodes_tested,970,KEPT,INPUT,INPUT: number of nodes examined (used by MMsurv)
+pathology_detail,pathology_details.lymphatic_invasion_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.margin_status,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.measurement_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.measurement_unit,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.metaplasia_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.micrometastasis_present,1096,IGNORED,REDUNDANT,Same information as a kept column
+pathology_detail,pathology_details.morphologic_architectural_pattern,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.necrosis_percent,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.necrosis_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.non_nodal_regional_disease,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.non_nodal_tumor_deposits,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.number_proliferating_cells,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.pathology_detail_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+pathology_detail,pathology_details.percent_tumor_invasion,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.percent_tumor_nuclei,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.perineural_invasion_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.peripancreatic_lymph_nodes_positive,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.peripancreatic_lymph_nodes_tested,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.prcc_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.prostatic_chips_positive_count,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.prostatic_chips_total_count,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.prostatic_involvement_percent,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.residual_tumor,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.residual_tumor_measurement,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.rhabdoid_percent,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.rhabdoid_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.sarcomatoid_percent,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.sarcomatoid_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.spindle_cell_percent_range,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.submitter_id,1096,IGNORED,IDENTIFIER,Database ID with no clinical meaning
+pathology_detail,pathology_details.timepoint_category,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.transglottic_extension,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_basal_diameter,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_burden,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_depth_descriptor,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_depth_measurement,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_infiltrating_lymphocytes,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_infiltrating_macrophages,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_largest_dimension_diameter,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_length_measurement,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_level_prostate,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_shape,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_thickness,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.tumor_width_measurement,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.vascular_invasion_present,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.vascular_invasion_type,0,IGNORED,EMPTY,No value for any patient
+pathology_detail,pathology_details.zone_of_origin_prostate,0,IGNORED,EMPTY,No value for any patient

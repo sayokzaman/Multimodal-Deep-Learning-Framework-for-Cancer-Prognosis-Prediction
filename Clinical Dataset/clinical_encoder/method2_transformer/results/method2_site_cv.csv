@@ -1,0 +1,3 @@
+model,features,val_C,val_SD
+Cox regression,mmsurv5,0.7420983986452164,0.05467717872017176
+Method 2: Transformer,mmsurv5,0.7403287166140753,0.06279246317848028

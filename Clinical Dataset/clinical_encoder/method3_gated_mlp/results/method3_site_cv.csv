@@ -1,0 +1,3 @@
+model,features,val_C,val_SD
+Cox regression,mmsurv5,0.7420983986452164,0.05467717872017176
+Method 3: gated MLP,mmsurv5,0.729986750876936,0.058993390357089566

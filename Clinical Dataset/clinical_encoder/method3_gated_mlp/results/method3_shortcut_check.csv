@@ -1,0 +1,5 @@
+features,missing_values,C_all,C_complete_records,n_complete
+mmsurv5,Filled in (official),0.7245656961096159,0.709774496428858,650
+mmsurv5,Hidden (shortcut risk),0.7261071690726695,0.7019902094534949,650
+extended,Filled in (official),0.7008563738683631,0.6933396571583441,536
+extended,Hidden (shortcut risk),0.7206997797895767,0.6713191950674164,536
