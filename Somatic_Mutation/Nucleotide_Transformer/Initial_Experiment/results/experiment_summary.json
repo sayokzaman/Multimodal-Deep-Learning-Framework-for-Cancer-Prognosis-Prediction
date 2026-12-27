@@ -1,0 +1,22 @@
+{
+    "model": "Nucleotide Transformer 500M 1000G",
+    "input_modality": "Somatic mutation only",
+    "total_patients": 1073,
+    "matched_patients": 1072,
+    "mutation_genes": 100,
+    "mutation_sparsity_percent": 96.24,
+    "pretrained_encoder_frozen": true,
+    "embedding_dimension": 128,
+    "training_patients": 750,
+    "validation_patients": 161,
+    "testing_patients": 161,
+    "training_events": 104,
+    "best_epoch": 4,
+    "stopping_epoch": 19,
+    "best_validation_loss": 4.166124,
+    "epoch_15_train_c_index": 0.7575,
+    "epoch_15_validation_c_index": 0.4212,
+    "epoch_15_generalization_gap": 0.3363,
+    "overfitting_detected": true,
+    "training_time_seconds": 1.01
+}
